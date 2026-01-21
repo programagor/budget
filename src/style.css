@@ -1,0 +1,38 @@
+body {
+	background-color: #efefef;
+	color: #3c3836;
+	font-family: sans-serif;
+	margin: 1px;
+}
+
+a {
+	color: #076678;
+}
+
+table, th, td {
+	border: 1px solid #928374;
+	border-collapse: collapse;
+}
+
+th {
+	background: #ebdbb2;
+}
+
+input[type=number], input[type=text], input[type=select] {
+	background: #fafafa;
+	border: 0px;
+	width: 120px;
+}
+
+input[type=submit] {
+	background: #d5c4a1;
+	border: 0px;
+}
+
+.positive_balance {
+	color: #79740e;
+}
+
+.negative_balance {
+	color: #9d0006;
+}

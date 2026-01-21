@@ -1,0 +1,4 @@
+<FilesMatch ".(inc|swp)$">
+Order allow,deny
+Deny from all
+</FilesMatch>
